@@ -1,31 +1,47 @@
 # MASTER FREE CODES
 
-🎓 **Course:** Frontend Web Development
-📖 **Lesson 01:** What Is HTML?
-📊 **Level:** Beginner
-🏫 **Instructor:** MASTER FREE CODES
+**Learn · Code · Innovate · Grow.** An open-source coding-school and developer community initiative by **NOVELLA MATRIX**.
 
-> LEARN • CODE • INNOVATE • GROW
+This repository contains the first public website and Class 001 learning material. The site is a responsive static HTML/CSS/JavaScript application and can be hosted on GitHub Pages, Vercel or another static host.
 
-## What's in this repo
+## Included
+- Responsive homepage and MFC visual identity
+- Learning paths, roadmap and Class 001 preview
+- Journal previews linking to founder articles
+- Community directory with official WhatsApp and Discord links
+- Public staff profile presentation
+- Staff-only publishing policy and secure-account setup notice
+- Open-source contribution guide
 
-| File | Purpose |
-| --- | --- |
-| `lesson-01-introduction-to-html.md` | The full Class 001 lesson notes |
-| `index.html` | Your first HTML page (Class 001 example) |
-| `EXERCISE.md` | Practical exercise + assignment questions |
+## Official links
+- Website: https://www.novellamatrix.org
+- WhatsApp Channel: https://whatsapp.com/channel/0029VbD6Jf11SWt3K0s5dX2D
+- WhatsApp Community Group: https://chat.whatsapp.com/LUR6B74OTDnKMtjPGTT6a7
+- Discord: https://discord.gg/Ta4GEAWQn
+- TikTok: https://www.tiktok.com/@novellamatrix
+- GitHub: https://github.com/mfc242/class-001-introduction-to-html
+- Medium: https://medium.com/@novellamatrix
 
-## Quick start
+## Founder articles
+- [Building MASTER FREE CODES: Scaling Mobile-First Tech Education](https://medium.com/@novellamatrix/building-master-free-codes-mfc-why-im-hiring-a-programmer-to-scale-mobile-first-tech-education-08ea06f4c8d2)
+- [Building an AI Dev Ecosystem: Inside NOVELLA MATRIX](https://medium.com/@novellamatrix/title-building-an-ai-dev-ecosystem-phone-first-inside-novella-matrix-by-ibrahim-akanni-c85fe8d0060e)
 
-1. Clone the repo
-2. Open `index.html` in your browser
-3. Complete the exercise in `EXERCISE.md`
-4. Post your answers and code in the MASTER FREE CODES community group
+## Run locally
+No framework or build step is required. Open index.html in a browser, or run:
+~~~bash
+python -m http.server 8000
+~~~
+Visit http://localhost:8000.
 
-## Class 002 — coming next
+## Accounts and staff publishing
+**There is no live account system in this starter.** Do not treat the staff access notice as authentication. Before enabling student registration or staff GitHub sign-in, add a real backend/database, OAuth application, secure sessions, server-side authorization, role management and an approved staff allowlist. Never expose student data or staff-only endpoints in a public static bundle.
 
-HTML Headings, Paragraphs, Links and Images.
+Students may learn and participate in the community. Only authorized staff may create official blog posts or edit staff profiles. Open-source contributors can propose code and lesson changes through pull requests; merging and editorial publication remain staff-reviewed.
 
----
+## Contributing
+See CONTRIBUTING.md. Open an issue, fork the project, make a focused change and submit a pull request.
 
-MASTER FREE CODES — *Sir Mfc*
+## License
+The existing repository LICENSE is GPL-3.0. Contributions and redistribution are governed by that license unless maintainers formally change it.
+
+MASTER FREE CODES is an initiative of NOVELLA MATRIX.
