@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "MASTER FREE CODES",
+  "short_name": "MFC",
+  "description": "Open-source technology education by NOVELLA MATRIX. Learn programming, build projects and grow with a developer community.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "categories": ["education", "developer", "productivity"],
+  "icons": [
+    {"src": "/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
