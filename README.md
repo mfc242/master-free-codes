@@ -2,48 +2,91 @@
 
 **Learn · Code · Innovate · Grow.** An open-source coding-school and developer community initiative by **NOVELLA MATRIX**.
 
-This repository contains the first public website and complete Class 001 HTML lesson with an interactive knowledge check. The site is a responsive static HTML/CSS/JavaScript application and can be hosted on GitHub Pages, Vercel or another static host.
+## Website
 
-## Included
-- Responsive homepage and MFC visual identity
-- Learning paths, roadmap and Class 001 preview
-- Journal previews linking to founder articles
-- Community directory with official WhatsApp and Discord links
-- Public staff profile presentation
-- Staff-only publishing policy and secure-account setup notice
-- Open-source contribution guide
+- Temporary website: https://masterfreecodes.aeliaai.org.ng
+- Future preferred domain: https://masterfreecodes.org
+- Vercel project: `master-free-codes`
+- Current GitHub repository: https://github.com/mfc242/class-001-introduction-to-html
+
+## Product direction
+
+MASTER FREE CODES is an original, mobile-first learning ecosystem inspired by effective patterns in free coding education, structured course platforms, interactive practice, academic assessment, community learning and career development. We do not copy third-party source code, branding, protected course materials or proprietary designs.
+
+Planned product areas:
+- Free, structured programming paths and instructor-led courses
+- Interactive practice, quizzes, assignments and coding challenges
+- Project submissions and learner portfolios
+- Staff-managed journal, blogs and profiles
+- Student community and collaboration
+- Future assessments, progress tracking and achievement records
+- Future MFC Market for reviewed resources and opportunities
+- Installable Progressive Web App for mobile and desktop
+
+## Current public pages
+
+- Home: https://masterfreecodes.aeliaai.org.ng/
+- About online teaching: https://masterfreecodes.aeliaai.org.ng/about/master-free-codes-online-teaching
+- Learning hub: https://masterfreecodes.aeliaai.org.ng/learn/
+- Features and roadmap: https://masterfreecodes.aeliaai.org.ng/features/
+- MFC Market: https://masterfreecodes.aeliaai.org.ng/market/
+- Our approach: https://masterfreecodes.aeliaai.org.ng/compare/
+- Journal: https://masterfreecodes.aeliaai.org.ng/journal/
+- Community: https://masterfreecodes.aeliaai.org.ng/community/
+- Install app: https://masterfreecodes.aeliaai.org.ng/install/
+- Class 001 — Introduction to HTML: https://masterfreecodes.aeliaai.org.ng/class-001.html
+
+## Current implementation
+
+- Responsive static website and MFC visual identity
+- Original Class 001 HTML lesson with an interactive knowledge check
+- Dedicated information, learning, market, comparison, community and journal pages
+- Original MFC journal articles
+- Page-specific SEO titles, descriptions, canonical URLs and Open Graph metadata
+- Open Graph artwork at `/og-image.svg`
+- XML sitemap and robots.txt
+- PWA manifest, install guidance and service worker with limited offline caching
+
+## Staff and student access
+
+Official blogs, staff profiles and teaching content are intended to be managed by approved staff. Students may learn, submit projects and participate in community activities, but must not receive staff publishing permissions.
+
+**Authentication is not yet active.** GitHub OAuth, a database, server-side role checks, staff approval and student dashboards must be implemented before account registration or the staff workspace opens. A GitHub login alone must never grant staff privileges.
 
 ## Official links
-- Website: https://www.novellamatrix.org
+
+- NOVELLA MATRIX: https://www.novellamatrix.org
 - WhatsApp Channel: https://whatsapp.com/channel/0029VbD6Jf11SWt3K0s5dX2D
-- WhatsApp Community Group: https://chat.whatsapp.com/LUR6B74OTDnKMtjPGTT6a7
+- WhatsApp Learning Group: https://chat.whatsapp.com/LUR6B74OTDnKMtjPGTT6a7
 - Discord: https://discord.gg/Ta4GEAWQn
 - Additional Discord invitation: https://discord.gg/ayesj3nRJ
 - TikTok: https://www.tiktok.com/@novellamatrix
-- GitHub: https://github.com/mfc242/class-001-introduction-to-html
-- Founder portfolio: https://akode-nine.vercel.app
 - Medium: https://medium.com/@novellamatrix
+- Founder portfolio: https://akode-nine.vercel.app
 
 ## Founder articles
+
 - [Building MASTER FREE CODES: Scaling Mobile-First Tech Education](https://medium.com/@novellamatrix/building-master-free-codes-mfc-why-im-hiring-a-programmer-to-scale-mobile-first-tech-education-08ea06f4c8d2)
 - [Building an AI Dev Ecosystem: Inside NOVELLA MATRIX](https://medium.com/@novellamatrix/title-building-an-ai-dev-ecosystem-phone-first-inside-novella-matrix-by-ibrahim-akanni-c85fe8d0060e)
 
 ## Run locally
-No framework or build step is required. Open index.html in a browser, or run:
-~~~bash
+
+No framework or build step is required. Open `index.html` in a browser or run a local static server:
+
+```bash
 python -m http.server 8000
-~~~
-Visit http://localhost:8000.
+```
 
-## Accounts and staff publishing
-**There is no live account system in this starter.** Do not treat the staff access notice as authentication. Before enabling student registration or staff GitHub sign-in, add a real backend/database, OAuth application, secure sessions, server-side authorization, role management and an approved staff allowlist. Never expose student data or staff-only endpoints in a public static bundle.
-
-Students may learn and participate in the community. Only authorized staff may create official blog posts or edit staff profiles. Open-source contributors can propose code and lesson changes through pull requests; merging and editorial publication remain staff-reviewed.
+Then visit http://localhost:8000.
 
 ## Contributing
-See CONTRIBUTING.md. Open an issue, fork the project, make a focused change and submit a pull request.
+
+1. Fork the repository.
+2. Create a branch for your change.
+3. Keep learning content original and cite references.
+4. Test on a mobile-sized viewport and desktop.
+5. Submit a pull request with a clear explanation.
 
 ## License
-The existing repository LICENSE is GPL-3.0. Contributions and redistribution are governed by that license unless maintainers formally change it.
 
-MASTER FREE CODES is an initiative of NOVELLA MATRIX.
+See [LICENSE](LICENSE) for the existing repository licence.
