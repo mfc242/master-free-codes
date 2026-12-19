@@ -7,7 +7,7 @@
 - Temporary website: https://masterfreecodes.aeliaai.org.ng
 - Future preferred domain: https://masterfreecodes.org
 - Vercel project: `master-free-codes`
-- Current GitHub repository: https://github.com/mfc242/class-001-introduction-to-html
+- Current GitHub repository: https://github.com/mfc242/master-free-codes
 
 ## Product direction
 
