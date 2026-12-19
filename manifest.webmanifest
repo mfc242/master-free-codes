@@ -6,12 +6,25 @@
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui", "browser"],
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
   "orientation": "any",
-  "background_color": "#071426",
-  "theme_color": "#071426",
-  "categories": ["education", "developer", "productivity"],
+  "background_color": "#eaf7ff",
+  "theme_color": "#eaf7ff",
+  "categories": [
+    "education",
+    "developer",
+    "productivity"
+  ],
   "icons": [
-    {"src": "/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
   ]
 }
