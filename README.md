@@ -34,7 +34,7 @@ Planned product areas:
 - Journal: https://masterfreecodes.aeliaai.org.ng/journal/
 - Community: https://masterfreecodes.aeliaai.org.ng/community/
 - Install app: https://masterfreecodes.aeliaai.org.ng/install/
-- Class 001 — Introduction to HTML: https://masterfreecodes.aeliaai.org.ng/class-001.html
+- Class 001 — Introduction to HTML: https://masterfreecodes.aeliaai.org.ng/class-001/
 
 ## Current implementation
 
