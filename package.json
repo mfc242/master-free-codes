@@ -1,1 +1,9 @@
-{"name":"master-free-codes","version":"1.0.0","private":false}
+{
+  "name": "master-free-codes",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Open-source coding school by NOVELLA MATRIX",
+  "scripts": {
+    "build": "echo \"Static HTML site — no build step required\""
+  }
+}
