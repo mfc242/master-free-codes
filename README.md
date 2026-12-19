@@ -2,7 +2,7 @@
 
 **Learn · Code · Innovate · Grow.** An open-source coding-school and developer community initiative by **NOVELLA MATRIX**.
 
-This repository contains the first public website and Class 001 learning material. The site is a responsive static HTML/CSS/JavaScript application and can be hosted on GitHub Pages, Vercel or another static host.
+This repository contains the first public website and complete Class 001 HTML lesson with an interactive knowledge check. The site is a responsive static HTML/CSS/JavaScript application and can be hosted on GitHub Pages, Vercel or another static host.
 
 ## Included
 - Responsive homepage and MFC visual identity
@@ -18,8 +18,10 @@ This repository contains the first public website and Class 001 learning materia
 - WhatsApp Channel: https://whatsapp.com/channel/0029VbD6Jf11SWt3K0s5dX2D
 - WhatsApp Community Group: https://chat.whatsapp.com/LUR6B74OTDnKMtjPGTT6a7
 - Discord: https://discord.gg/Ta4GEAWQn
+- Additional Discord invitation: https://discord.gg/ayesj3nRJ
 - TikTok: https://www.tiktok.com/@novellamatrix
 - GitHub: https://github.com/mfc242/class-001-introduction-to-html
+- Founder portfolio: https://akode-nine.vercel.app
 - Medium: https://medium.com/@novellamatrix
 
 ## Founder articles
