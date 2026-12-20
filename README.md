@@ -76,6 +76,18 @@ The current website uses these supplied assets pending a future local asset-libr
 - [MFC staff emblem](https://i.ibb.co/XmTxK30/file-00000000c64481f4ba13a0ae4c72bbf9-4.jpg)
 - [MFC banner](https://i.ibb.co/DfHYdKMT/file-00000000d09c8246b29ce41aebe3c43a.png)
 - [MFC student photograph](https://i.ibb.co/PGkszBQ6/1797716313814.jpg)
+- [MFC shop/market banner](https://i.ibb.co/wNV3hLfy/file-00000000549081f4926e22c9c14af56a.jpg)
+- [MFC homepage campaign banner](https://i.ibb.co/QF6RH4Q2/file-00000000549081f4926e22c9c14af56a-2.jpg)
+- [MFC project showcase](https://i.ibb.co/YBjW6tZp/file-00000000549081f4926e22c9c14af56a-5.jpg)
+- [MFC homepage banner 2](https://i.ibb.co/TMcFfz0z/file-000000003a7c81f492792bc2a133229e.png)
+- [MFC install-app banner](https://i.ibb.co/YFGcZb5X/file-00000000223081f4ab312249228cd271.jpg)
+- [MFC Journal banner](https://i.ibb.co/MkmwVDbT/file-00000000223081f4ab312249228cd271-2.jpg)
+- [MFC staff banner](https://i.ibb.co/qMVRvv7T/file-00000000eac4824387ff8c9742bf7fc5.jpg)
+- [MFC second project showcase](https://i.ibb.co/PZqPqqbb/file-00000000eac4824387ff8c9742bf7fc5-2.jpg)
+
+## NOVELLA MATRIX deployment vision
+
+See [NOVELLA MATRIX deployment platform and large-file vision](docs/novella-matrix-deployment-platform-vision.md). This is a planning document, not a live deployment service. The intended future MFC handoff is to `https://dashboard.novellamatrix.org`; the dashboard and domain are not yet operational. The 4 TB ambition is documented as a target requiring provider validation, object storage, resumable multipart uploads, security controls and cost modelling.
 
 ## AELIA AI integration direction
 
