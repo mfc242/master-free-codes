@@ -62,7 +62,24 @@ Official blogs, staff profiles and teaching content are intended to be managed b
 - Additional Discord invitation: https://discord.gg/ayesj3nRJ
 - TikTok: https://www.tiktok.com/@novellamatrix
 - Medium: https://medium.com/@novellamatrix
+- Telegram: https://t.me/masterfreecodes
 - Founder portfolio: https://akode-nine.vercel.app
+
+## Official brand assets
+
+The current website uses these supplied assets pending a future local asset-library migration:
+
+- [NOVELLA MATRIX logo](https://i.ibb.co/XxKzSXfH/file-0000000071a881f4bca65013ab8e00ec.png)
+- [Founder portrait — Ibrahim Akanni Ahmad](https://i.ibb.co/vC5PqSTx/file-0000000042948243a3848a92903a248b.png)
+- [MFC primary logo](https://i.ibb.co/wr7YwMqv/file-00000000c64481f4ba13a0ae4c72bbf9-2.jpg)
+- [MFC flag](https://i.ibb.co/N2tRhW9X/file-00000000c64481f4ba13a0ae4c72bbf9-3.jpg)
+- [MFC staff emblem](https://i.ibb.co/XmTxK30/file-00000000c64481f4ba13a0ae4c72bbf9-4.jpg)
+- [MFC banner](https://i.ibb.co/DfHYdKMT/file-00000000d09c8246b29ce41aebe3c43a.png)
+- [MFC student photograph](https://i.ibb.co/PGkszBQ6/1797716313814.jpg)
+
+## AELIA AI integration direction
+
+See [AELIA AI × MFC student assistant and developer platform roadmap](docs/aelia-ai-student-agent-and-developer-platform.md). This describes planned capabilities; the AI assistant, repository hosting, organisation management and sponsored-domain programme are not yet implemented.
 
 ## Founder articles
 
