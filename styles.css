@@ -61,3 +61,11 @@ body{background:var(--paper);color:var(--ink);transition:background .25s,color .
  .project-showcase-secondary{width:42%;height:35%;right:12px;bottom:12px}
  .editorial-banner-image{opacity:.14}
 }
+
+/* Layering and placement refinements for homepage artwork */
+.hero-grid{z-index:0}
+.hero-brand-art{z-index:0}
+.hero-content,.hero-bottom{z-index:1}
+.home-secondary-banner{position:absolute;z-index:1;right:clamp(18px,5vw,70px);bottom:22px;width:clamp(105px,15vw,190px);height:100px;border:1px solid #bce8fa80;border-radius:12px;overflow:hidden;box-shadow:0 14px 40px #0005;transform:rotate(2deg)}
+.home-secondary-banner img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.home-secondary-banner{right:18px;bottom:76px;width:100px;height:68px}.hero-content{z-index:2}.hero-bottom{position:relative}}
