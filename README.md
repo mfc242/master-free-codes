@@ -45,13 +45,27 @@ Planned product areas:
 - Page-specific SEO titles, descriptions, canonical URLs and Open Graph metadata
 - Open Graph artwork at `/og-image.svg`
 - XML sitemap and robots.txt
+- Separate Privacy Policy, Cookie Policy, Terms & Conditions, Terms of Conduct and Community Code of Conduct pages
+- Cookie preference notice and policy links in the site footer
 - PWA manifest, install guidance and service worker with limited offline caching
 
 ## Staff and student access
 
 Official blogs, staff profiles and teaching content are intended to be managed by approved staff. Students may learn, submit projects and participate in community activities, but must not receive staff publishing permissions.
 
-**Authentication is not yet active.** GitHub OAuth, a database, server-side role checks, staff approval and student dashboards must be implemented before account registration or the staff workspace opens. A GitHub login alone must never grant staff privileges.
+**Authentication is not yet active.** Google, GitHub and Telegram sign-in, email verification, a database, server-side role checks, staff approval and student dashboards must be implemented before account registration or the staff workspace opens. A provider login alone must never grant staff privileges.
+
+See [authentication, verification and community publishing specification](docs/authentication-verification-and-community-publishing.md). The Vercel team has a Neon integration installed, but no database is attached to this project yet. Resend is connected to the workspace, but no verified sending domain is configured. Do not treat email verification or author activity notifications as active until these prerequisites are complete.
+
+## Policies
+
+- [Privacy Policy](https://masterfreecodes.aeliaai.org.ng/privacy-policy/)
+- [Cookie Policy](https://masterfreecodes.aeliaai.org.ng/cookie-policy/)
+- [Terms & Conditions](https://masterfreecodes.aeliaai.org.ng/terms-and-conditions/)
+- [Terms of Conduct](https://masterfreecodes.aeliaai.org.ng/terms-of-conduct/)
+- [Community Code of Conduct](https://masterfreecodes.aeliaai.org.ng/code-of-conduct/)
+
+These documents are initial drafts and should receive legal review before account-based or paid services launch.
 
 ## Official links
 
